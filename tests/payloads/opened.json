@@ -1,0 +1,58 @@
+{
+ "action": "opened",
+ "number": 7,
+ "pull_request": {
+  "id": 5005,
+  "number": 7,
+  "state": "open",
+  "title": "Grow m0",
+  "draft": false,
+  "user": {
+   "login": "contributor",
+   "id": 42,
+   "type": "User"
+  },
+  "head": {
+   "label": "acme:grow",
+   "ref": "grow",
+   "sha": "1111111111111111111111111111111111111111",
+   "repo": {
+    "id": 1001,
+    "name": "shop",
+    "full_name": "acme/shop",
+    "private": false,
+    "fork": false,
+    "default_branch": "main"
+   }
+  },
+  "base": {
+   "label": "acme:main",
+   "ref": "main",
+   "sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "repo": {
+    "id": 1001,
+    "name": "shop",
+    "full_name": "acme/shop",
+    "private": false,
+    "fork": false,
+    "default_branch": "main"
+   }
+  }
+ },
+ "repository": {
+  "id": 1001,
+  "name": "shop",
+  "full_name": "acme/shop",
+  "private": false,
+  "fork": false,
+  "default_branch": "main"
+ },
+ "installation": {
+  "id": 9009
+ },
+ "sender": {
+  "login": "contributor",
+  "id": 42,
+  "type": "User"
+ }
+}

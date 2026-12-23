@@ -46,10 +46,10 @@ One `/goal` per phase, then `/clear`, so each phase starts with fresh context.
 
 ## Phase 5: GitHub App
 - [x] 5.1 `score_pr(repo, base, head)`: same feature code as training. Done when: replaying 20 landed changes as PRs gives identical features.
-- [ ] 5.2 FastAPI webhook: verify `X-Hub-Signature-256` in constant time, dedupe on delivery ID, answer fast, queue the work.
-- [ ] 5.3 Worker: bare clone cache, fetch `refs/pull/N/head`, score, upsert ONE comment: percentile in this repo, top 3 reasons,
+- [x] 5.2 FastAPI webhook: verify `X-Hub-Signature-256` in constant time, dedupe on delivery ID, answer fast, queue the work.
+- [x] 5.3 Worker: bare clone cache, fetch `refs/pull/N/head`, score, upsert ONE comment: percentile in this repo, top 3 reasons,
       and the holdout precision. Permissions: contents read, pull requests write. Never check out or run PR code.
-- [ ] 5.4 Tests on recorded payloads: bad signature, duplicate delivery, fork PR, force-push, repo with too little history (says so, no score).
+- [x] 5.4 Tests on recorded payloads: bad signature, duplicate delivery, fork PR, force-push, repo with too little history (says so, no score).
 - [ ] 5.5 HUMAN: register the App, keep the private key in `.env`, install it on a test repo.
 
 ```

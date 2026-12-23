@@ -21,5 +21,13 @@
   to 1 (for speed) moved p@10% by up to 2.9 points. Both sets of runs are in experiments.csv. One thread is now fixed,
   and a rerun reproduces every number.
 - P3.3: the bootstrap covers the test sample only, so the intervals are if anything too narrow.
+- P5.1: a PR is scored as the tree `git merge-tree` says it would land, so main moving on does not distort its size.
+  With conflicts there is no such tree, so the diff from the merge base is used. 20 of 20 replays are identical.
+- P5.1: decision: no score below 200 production changes or 20 linked changes. The 20 is the SPEC inclusion rule.
+- P5.2: decision: the queue and delivery IDs live in one SQLite file, with one row per PR. A force-push replaces a waiting
+  job and is not lost if it arrives while the old one runs.
+- P5.3: anyone can paste the comment marker, so the App only edits comments GitHub attributes to it.
+- P5.4: the payloads are trimmed, hand-written files in GitHub's documented shape, NOT captured from a live App (that
+  needs the HUMAN task 5.5). Replace them with real deliveries once the App is registered.
 
 ## Blocked
