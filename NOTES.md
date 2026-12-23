@@ -29,5 +29,10 @@
 - P5.3: anyone can paste the comment marker, so the App only edits comments GitHub attributes to it.
 - P5.4: the payloads are trimmed, hand-written files in GitHub's documented shape, NOT captured from a live App (that
   needs the HUMAN task 5.5). Replace them with real deliveries once the App is registered.
+- P6: static export that reads web/data/*.json, written by scripts/export_web.py. A test fails if dev.md or results.json
+  no longer matches dev.json.
+- P6.2: decision: with no installed App there are no real PRs, so the list shows the latest 25 landed changes per dev repo
+  replayed as PRs, scored by a model fitted only on what was known before the first of them.
 
 ## Blocked
+Nothing is blocked. Waiting on a human: 1.4, 4.1, 4.2 and 5.5.

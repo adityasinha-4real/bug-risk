@@ -57,5 +57,5 @@ One `/goal` per phase, then `/clear`, so each phase starts with fresh context.
 ```
 
 ## Phase 6: Next.js dashboard
-- [ ] 6.1 Results page: model vs churn vs base rate per repo with intervals, holdout marked, limits stated.
-- [ ] 6.2 PR list with score and reasons. Reads static JSON or the API; no Python on Vercel.
+- [x] 6.1 Results page: model vs churn vs base rate per repo with intervals, holdout marked, limits stated.
+- [x] 6.2 PR list with score and reasons. Reads static JSON or the API; no Python on Vercel.
