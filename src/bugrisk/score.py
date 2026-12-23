@@ -70,15 +70,20 @@ def pr_features(repo: str, base: str, head: str, now: int | None = None) -> pd.S
 
 def build_profile(repo: str, base: str, others: list[RepoData]) -> Profile:
     """Mine the history of `base` and fit the frozen configuration on it. Minutes on a large repo, so cache it."""
-    cfg, history = frozen_config(), load_changes(repo, base)
+    history = load_changes(repo, base)
     features = build(repo, history)
     if len(features) < MIN_CHANGES:
         raise TooLittleHistory(f"{len(features)} production changes have landed, {MIN_CHANGES} are needed")
-    links = pd.DataFrame([asdict(x) for x in run_szz(repo, first_parent_history(repo, base), cfg["labels"]).links],
-                         columns=LINK_COLUMNS)
+    szz = run_szz(repo, first_parent_history(repo, base), frozen_config()["labels"])
+    links = pd.DataFrame([asdict(x) for x in szz.links], columns=LINK_COLUMNS)
     train = features.assign(time=features.sha.map({c.sha: c.time for c in history}))
     train = train.sort_values("time", kind="stable").reset_index(drop=True)
-    now = max(c.time for c in history)
+    return fit_profile(train, links, others, max(c.time for c in history))
+
+
+def fit_profile(train: pd.DataFrame, links: pd.DataFrame, others: list[RepoData], now: int) -> Profile:
+    """Fit the frozen configuration on `train` (oldest first), with labels as known at `now`."""
+    cfg = frozen_config()
     y = labels(train, links, now, HORIZON_DAYS)
     if y.sum() < MIN_POSITIVES:
         raise TooLittleHistory(f"{y.sum()} past changes are linked to a later fix, {MIN_POSITIVES} are needed")
@@ -96,9 +101,12 @@ def _scale(p: Profile, X: pd.DataFrame) -> pd.DataFrame:
 
 def score_pr(repo: str, base: str, head: str, profile: Profile, now: int | None = None) -> Score | None:
     x = pr_features(repo, base, head, int(clock.time()) if now is None else now)
-    if x is None:
-        return None
-    X = _scale(profile, x.to_frame().T.astype(float))
+    return None if x is None else score_features(x, head, profile)
+
+
+def score_features(x: pd.Series, head: str, profile: Profile) -> Score:
+    x = x[profile.model.features].astype(float)
+    X = _scale(profile, x.to_frame().T)
     below = np.searchsorted(profile.recent_scores, profile.model.score(X)[0], "left")
     n = len(profile.recent_scores)
     return Score(head, int(100 * below / n), n, reasons(x, profile.model.contributions(X).iloc[0]))
