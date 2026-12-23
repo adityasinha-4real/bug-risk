@@ -13,5 +13,13 @@
 - P2.6: decision: complexity is summed over the change's files and is NaN if any file does not parse. That is 9-23% of
   rows, mostly Python 2 history, so the NaN share falls over time.
 - P2.2-2.6 share one pass (features.py) and were developed together, so they are one commit.
+- P3 design, fixed before any result: small grids, seed 0, tuning on the last quarter of the training window by average
+  precision, final = learned model with the best mean dev p@10% on R labels (churn is the reference, not a candidate).
+- P3.1-3.3 result: 0 of 16 model/repo pairs clearly beat churn and 0 clearly lose. Best mean is xgboost/pooled, about one
+  point above churn. Leaving out the size group hurts most; the other groups move the mean by about a point or less.
+- P3.1 surprise: xgboost with subsampling is not reproducible across thread counts, even with a seed. Going from 2 threads
+  to 1 (for speed) moved p@10% by up to 2.9 points. Both sets of runs are in experiments.csv. One thread is now fixed,
+  and a rerun reproduces every number.
+- P3.3: the bootstrap covers the test sample only, so the intervals are if anything too narrow.
 
 ## Blocked

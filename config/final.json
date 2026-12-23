@@ -1,0 +1,54 @@
+{
+ "learner": "xgboost",
+ "scope": "pooled",
+ "features": [
+  "added",
+  "deleted",
+  "files",
+  "dirs",
+  "entropy",
+  "author_changes",
+  "author_file_changes",
+  "author_days_since_last",
+  "file_changes_max",
+  "file_changes_mean",
+  "file_authors_max",
+  "file_authors_mean",
+  "file_age_days_mean",
+  "file_fixes_max",
+  "file_fixes_mean",
+  "missing_coupled",
+  "complexity_before",
+  "complexity_delta"
+ ],
+ "grid": [
+  {
+   "max_depth": 2,
+   "n_estimators": 100
+  },
+  {
+   "max_depth": 2,
+   "n_estimators": 300
+  },
+  {
+   "max_depth": 4,
+   "n_estimators": 100
+  },
+  {
+   "max_depth": 4,
+   "n_estimators": 300
+  }
+ ],
+ "seed": 0,
+ "threads": 1,
+ "labels": "r",
+ "horizon_days": 365,
+ "top": 0.1,
+ "selected_by": "best mean p@10% over the dev repos among learned models, R-SZZ labels",
+ "dev_repos": [
+  "scrapy",
+  "pytest",
+  "celery",
+  "sphinx"
+ ]
+}
