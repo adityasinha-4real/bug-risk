@@ -44,11 +44,11 @@
  "labels": "r",
  "horizon_days": 365,
  "top": 0.1,
- "selected_by": "best mean p@10% over the dev repos among learned models, R-SZZ labels",
  "dev_repos": [
   "scrapy",
   "pytest",
   "celery",
   "sphinx"
- ]
+ ],
+ "selected_by": "best mean p@10% over the dev repos among learned models, R-SZZ labels"
 }

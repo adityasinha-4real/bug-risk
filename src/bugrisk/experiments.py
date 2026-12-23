@@ -140,8 +140,8 @@ def run_all(root: Path) -> dict:
                rerun_spread=rerun_spread(reports / "experiments.csv"))
     (reports / "dev.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8", newline="\n")
     final = dict(learner=m, scope=s, features=FEATURES, grid=GRIDS[m], seed=SEED, threads=1, labels="r",
-                 horizon_days=365, top=0.10, selected_by="best mean p@10% over the dev repos among learned models, R-SZZ labels",
-                 dev_repos=list(DEV_REPOS))
+                 horizon_days=365, top=0.10, dev_repos=list(DEV_REPOS),
+                 selected_by="best mean p@10% over the dev repos among learned models, R-SZZ labels")
     (root / "config" / "final.json").write_text(json.dumps(final, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(results)} configurations evaluated, {logged} new rows in experiments.csv, final model: {best}")
     print("\n".join(out["alarms"]) or "leakage alarms: none")
