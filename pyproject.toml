@@ -9,7 +9,7 @@ requires-python = ">=3.10"
 dependencies = ["numpy", "pandas"]
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff"]
+dev = ["pytest", "pytest-xdist", "ruff"]
 ml = ["scikit-learn", "xgboost"]
 
 [tool.setuptools.packages.find]
@@ -17,6 +17,7 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "-n 8"
 
 [tool.ruff]
 line-length = 120

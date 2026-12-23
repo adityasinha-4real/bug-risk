@@ -16,7 +16,8 @@ import ast
 import re
 import warnings
 from collections import defaultdict
-from dataclasses import dataclass, field
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field, replace
 
 from .gitio import EMPTY_TREE, Commit, git, is_prod_code
 
@@ -137,33 +138,46 @@ def blame(repo: str, rev: str, path: str, nums: list[int]) -> dict[int, str]:
     return {int(m[2]): m[1] for line in raw.split("\n") if (m := _BLAME.match(line))}
 
 
-def run_szz(repo: str, history: list[Commit], variant: str = "r", max_files: int = 20) -> SZZResult:
+def _candidates(repo: str, c: Commit, order: dict[str, int], max_files: int) -> dict[tuple[str, str], int] | None:
+    """{(inducing sha, path): lines} for one fix. None if the fix is too sweeping to blame."""
+    touched = deleted_lines(repo, c)
+    if len(touched) > max_files:  # sweeping change labelled "fix": too noisy to blame
+        return None
+    found: dict[tuple[str, str], int] = defaultdict(int)
+    for path, nums in touched.items():
+        keep = code_lines(git(repo, "show", f"{c.parent}:{path}"))
+        nums = [n for n in nums if n in keep]
+        if nums:
+            for sha in blame(repo, c.parent, path, nums).values():
+                if sha in order:
+                    found[(sha, path)] += 1
+    return dict(found)
+
+
+def latest_only(res: SZZResult, history: list[Commit]) -> SZZResult:
+    """R-SZZ from an AG-SZZ result: per fix keep only the most recent inducing change."""
+    order = {c.sha: i for i, c in enumerate(history)}
+    latest: dict[str, str] = {}
+    for x in res.links:
+        if x.fix_sha not in latest or order[x.inducing_sha] > order[latest[x.fix_sha]]:
+            latest[x.fix_sha] = x.inducing_sha
+    return SZZResult([x for x in res.links if x.inducing_sha == latest[x.fix_sha]], replace(res.stats))
+
+
+def run_szz(repo: str, history: list[Commit], variant: str = "r", max_files: int = 20, jobs: int = 3) -> SZZResult:
     if variant not in {"ag", "r"}:
         raise ValueError(variant)
     order = {c.sha: i for i, c in enumerate(history)}
-    res = SZZResult()
-    for c in history:
-        if not is_fix(c.message):
-            continue
-        res.stats.fixes += 1
-        touched = deleted_lines(repo, c)
-        if len(touched) > max_files:  # sweeping change labelled "fix": too noisy to blame
-            res.stats.skipped_large += 1
-            continue
-        found: dict[tuple[str, str], int] = defaultdict(int)
-        for path, nums in touched.items():
-            keep = code_lines(git(repo, "show", f"{c.parent}:{path}"))
-            nums = [n for n in nums if n in keep]
-            if nums:
-                for sha in blame(repo, c.parent, path, nums).values():
-                    if sha in order:
-                        found[(sha, path)] += 1
-        if not found:
-            res.stats.no_blameable_lines += 1
-            continue
-        if variant == "r":
-            latest = max((s for s, _ in found), key=order.__getitem__)
-            found = {k: v for k, v in found.items() if k[0] == latest}
-        res.stats.linked_fixes += 1
-        res.links += [Link(c.sha, c.time, s, p, n) for (s, p), n in found.items()]
-    return res
+    fixes = [c for c in history if is_fix(c.message)]
+    res = SZZResult(stats=SZZStats(fixes=len(fixes)))
+    # Fixes are independent and the time goes into git subprocesses, so threads are enough. map() keeps order.
+    with ThreadPoolExecutor(jobs) as pool:
+        for c, found in zip(fixes, pool.map(lambda c: _candidates(repo, c, order, max_files), fixes), strict=True):
+            if found is None:
+                res.stats.skipped_large += 1
+            elif not found:
+                res.stats.no_blameable_lines += 1
+            else:
+                res.stats.linked_fixes += 1
+                res.links += [Link(c.sha, c.time, s, p, n) for (s, p), n in found.items()]
+    return latest_only(res, history) if variant == "r" else res
