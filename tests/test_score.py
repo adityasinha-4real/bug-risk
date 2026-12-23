@@ -11,12 +11,12 @@ from bugrisk.models import FEATURES, RepoData
 from bugrisk.score import TooLittleHistory, build_profile, landed_as_pr, pr_features, reasons, score_pr
 
 
-def history(path, n=260, fix_every=4):
-    """A repo where every 4th change fixes a line that an earlier change wrote."""
+def history(path, n=260, fix_every=8):
+    """A repo where every 8th change fixes a line that an earlier change wrote."""
     r = FastRepo(path)
     for i in range(n):
         body = lines(10) + f"v = {i}\n" + lines(i % 7, "z")
-        r.add(f"Fix v {i}" if i % fix_every == 3 else f"edit {i}", {f"p/m{i % 5}.py": body}, days=2)
+        r.add(f"Fix v {i}" if i % fix_every == fix_every - 1 else f"edit {i}", {f"p/m{i % 5}.py": body}, days=2)
     base = r.tip["main"]
     r.pr = r.add("wip", {"p/m0.py": lines(40, "q"), "p/new.py": lines(5)}, "Bob <b@x.org>", branch="pr", base=base)
     r.docs = r.add("docs", {"README.md": "hi\n"}, branch="docs", base=base)

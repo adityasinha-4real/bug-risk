@@ -1,0 +1,1375 @@
+{
+ "status": "labels not yet audited, holdout pending",
+ "latest": 25,
+ "repos": [
+  "scrapy",
+  "pytest",
+  "celery",
+  "sphinx"
+ ],
+ "changes": [
+  {
+   "repo": "scrapy",
+   "sha": "49ed471a611d81ee5d55834ee95827f7ae3992bc",
+   "title": "Privatize core manager modules (#8512)",
+   "percentile": 95,
+   "reasons": [
+    "1887 changed lines in 15 production files",
+    "a touched file has had 21 earlier fixes"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/49ed471a611d81ee5d55834ee95827f7ae3992bc"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "b48959aca607431e23df26627dd73e89e4bb5997",
+   "title": "Make the scraper API private. (#8509)",
+   "percentile": 93,
+   "reasons": [
+    "1290 changed lines in 6 production files",
+    "a touched file has had 21 earlier fixes"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/b48959aca607431e23df26627dd73e89e4bb5997"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "0eb447b33490ea2ec1c747e0650f751b52a9ed5c",
+   "title": "Return True from is_asyncio_available() before a reactor or loop exists. (#8494)",
+   "percentile": 92,
+   "reasons": [
+    "the touched files are 312 days old on average",
+    "a touched file has changed 27 times before",
+    "a touched file has had 3 authors"
+   ],
+   "date": "2026-11-16",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/0eb447b33490ea2ec1c747e0650f751b52a9ed5c"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "fdeac2f26c665d497b8234b4e1ef0720f0e25d7c",
+   "title": "Privatize more utils (#8508)",
+   "percentile": 89,
+   "reasons": [
+    "663 changed lines in 16 production files",
+    "a touched file has had 17 earlier fixes"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/fdeac2f26c665d497b8234b4e1ef0720f0e25d7c"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "e63a574c767d7a9438c21db158f605f1c44c6e6a",
+   "title": "Keep robots.txt rules of HTTP and HTTPS URLs apart (#8435)",
+   "percentile": 83,
+   "reasons": [
+    "108 changed lines in 3 production files",
+    "a touched file has had 14 earlier fixes",
+    "the author has landed 5 changes here, 0 of them in these files"
+   ],
+   "date": "2026-11-13",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/e63a574c767d7a9438c21db158f605f1c44c6e6a"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "d19f1f8b55375c6429201c553e34a4338b67b2b8",
+   "title": "Add Headers.raw and document the class (#8511)",
+   "percentile": 73,
+   "reasons": [
+    "129 changed lines in 9 production files",
+    "a touched file has had 7 earlier fixes",
+    "the change is spread over 7 directories"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/d19f1f8b55375c6429201c553e34a4338b67b2b8"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "e68d0e38616d352e5ff980a2c37181875c50c2d0",
+   "title": "Allow configured URL schemes in commands (#8520)",
+   "percentile": 73,
+   "reasons": [
+    "a touched file has had 17 earlier fixes",
+    "the author has landed 2 changes here, 0 of them in these files",
+    "the change is spread over 2 directories"
+   ],
+   "date": "2026-11-27",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/e68d0e38616d352e5ff980a2c37181875c50c2d0"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "d2052b866c35f036d00307b80208b47ba1f9aa6f",
+   "title": "Ignore sitemaps without a root element instead of raising StopIteration (#8532)",
+   "percentile": 72,
+   "reasons": [
+    "the touched files are 73 days old on average",
+    "a touched file has changed 3 times before",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-11-27",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/d2052b866c35f036d00307b80208b47ba1f9aa6f"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "00acf3f31a322871a47aead5fec610d900263103",
+   "title": "Return exceptions instead of Failures from send_catch_log(). (#8519)",
+   "percentile": 69,
+   "reasons": [
+    "75 changed lines in 4 production files",
+    "a touched file has had 19 earlier fixes",
+    "the change is spread over 3 directories"
+   ],
+   "date": "2026-11-19",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/00acf3f31a322871a47aead5fec610d900263103"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "9d8afd772516bb11b2f4b73ccc1c3ece65acfe91",
+   "title": "Reject Python keywords as project names in startproject (#8578)",
+   "percentile": 61,
+   "reasons": [
+    "a touched file has had 9 earlier fixes",
+    "the author has landed 8 changes here, 0 of them in these files"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/9d8afd772516bb11b2f4b73ccc1c3ece65acfe91"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "6b827b7ce58cd14c9835e17c3516a1846a7272a6",
+   "title": "Bump typing deps. (#8606)",
+   "percentile": 57,
+   "reasons": [
+    "a touched file has had 17 earlier fixes",
+    "the change is spread over 3 directories"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/6b827b7ce58cd14c9835e17c3516a1846a7272a6"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "c0e00895d574a5d51552eb371ca86549f532e31b",
+   "title": "Keep CSV columns aligned when include_headers_line is False (#8515)",
+   "percentile": 50,
+   "reasons": [
+    "the author has landed 6 changes here, 0 of them in these files",
+    "a touched file has had 6 earlier fixes"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/c0e00895d574a5d51552eb371ca86549f532e31b"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "86e136b9f3a0fb07f96eec0952d6efe028d281d4",
+   "title": "Match allowed_domains case-insensitively in OffsiteMiddleware (#8514)",
+   "percentile": 43,
+   "reasons": [
+    "a touched file has changed 16 times before",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/86e136b9f3a0fb07f96eec0952d6efe028d281d4"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "6609a421b7ca80df485895fd6463c6a8fabe49bb",
+   "title": "Use a private loop in the reactorless mode. (#8510)",
+   "percentile": 36,
+   "reasons": [
+    "a touched file has had 21 earlier fixes",
+    "cyclomatic complexity of the touched files is 232, changed by +2",
+    "a touched file has had 38 authors"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/6609a421b7ca80df485895fd6463c6a8fabe49bb"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "4870fe2afa0975326745827ef55e18166c61d2c8",
+   "title": "Avoid copying media bodies while computing checksums (#8553)",
+   "percentile": 34,
+   "reasons": [
+    "a touched file has had 10 earlier fixes",
+    "the author has landed 3 changes here, 0 of them in these files",
+    "a touched file has had 39 authors"
+   ],
+   "date": "2026-12-16",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/4870fe2afa0975326745827ef55e18166c61d2c8"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "758eb5bb46e9db75d92624ea0f2419061021090f",
+   "title": "Use canonical HTTP status names from stdlib. (#8487)",
+   "percentile": 31,
+   "reasons": [
+    "a touched file has had 12 earlier fixes",
+    "the change is spread over 2 directories"
+   ],
+   "date": "2026-11-13",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/758eb5bb46e9db75d92624ea0f2419061021090f"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "9dfd4c607ff6b97decd51ed70bfd21143d0105d3",
+   "title": "Bump pylint, pin astroid. (#8560)",
+   "percentile": 31,
+   "reasons": [
+    "a touched file has had 9 earlier fixes"
+   ],
+   "date": "2026-12-02",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/9dfd4c607ff6b97decd51ed70bfd21143d0105d3"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "1bdb3488f86dfe5689ff364242ae8ebaa7d5175e",
+   "title": "Allow empty port or creds in FTPFilesStore. (#8490)",
+   "percentile": 19,
+   "reasons": [
+    "a touched file has had 10 earlier fixes",
+    "cyclomatic complexity of the touched files is 141, changed by +2"
+   ],
+   "date": "2026-11-13",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/1bdb3488f86dfe5689ff364242ae8ebaa7d5175e"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "034d9bc9caf989f08964cbd9552121d7adcddcaa",
+   "title": "Stop passing media_downloaded() errors to media_failed(). (#8489)",
+   "percentile": 17,
+   "reasons": [
+    "a touched file has had 4 earlier fixes"
+   ],
+   "date": "2026-11-13",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/034d9bc9caf989f08964cbd9552121d7adcddcaa"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "531bc329984701fcfa02993720382072f3a390d5",
+   "title": "Close the reactorless loop of AsyncCrawlerProcess instances never started (#8528)",
+   "percentile": 14,
+   "reasons": [
+    "a touched file has had 21 earlier fixes"
+   ],
+   "date": "2026-11-23",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/531bc329984701fcfa02993720382072f3a390d5"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "3f88d4971a1a452c1414abe7e1aa660ca60ba708",
+   "title": "Remove outdated module docstrings from scrapy.http (#8537)",
+   "percentile": 14,
+   "reasons": [
+    "a touched file has had 10 earlier fixes",
+    "the author's first change in this repo",
+    "the change is spread over 2 directories"
+   ],
+   "date": "2026-11-27",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/3f88d4971a1a452c1414abe7e1aa660ca60ba708"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "1eea4acd836ea92bf225e0c630558b723c0b726a",
+   "title": "skip nested async function in is_generator_with_return_value (#8497)",
+   "percentile": 10,
+   "reasons": [
+    "a touched file has had 12 earlier fixes",
+    "the author's first change in this repo",
+    "a touched file has had 41 authors"
+   ],
+   "date": "2026-11-18",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/1eea4acd836ea92bf225e0c630558b723c0b726a"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "0dceca59e134d0cc0fccf313b23d0f5207175414",
+   "title": "Use Headers.to_string() in FilesystemCacheStorage. (#8491)",
+   "percentile": 3,
+   "reasons": [],
+   "date": "2026-11-13",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/0dceca59e134d0cc0fccf313b23d0f5207175414"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "953a7f423a6e506bf47e44d52c7dd0e45c979b8b",
+   "title": "Fix a merge error. (#8495)",
+   "percentile": 3,
+   "reasons": [],
+   "date": "2026-11-16",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/953a7f423a6e506bf47e44d52c7dd0e45c979b8b"
+  },
+  {
+   "repo": "scrapy",
+   "sha": "5a327c210739f002b1ab422f1d1a4b332df826a3",
+   "title": "Remove redundant spider middleware module docstrings (#8615)",
+   "percentile": 1,
+   "reasons": [],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/scrapy/scrapy/commit/5a327c210739f002b1ab422f1d1a4b332df826a3"
+  },
+  {
+   "repo": "pytest",
+   "sha": "7586d9531944a185895592449c0ffad1b8e41991",
+   "title": "Stop parametrized exception instances from keeping test frames alive",
+   "percentile": 90,
+   "reasons": [
+    "cyclomatic complexity of the touched files is 107, changed by +11",
+    "70 changed lines in 1 production file",
+    "a touched file has had 33 earlier fixes"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/7586d9531944a185895592449c0ffad1b8e41991"
+  },
+  {
+   "repo": "pytest",
+   "sha": "0ff802a49f4e6b704461216a62cd1b90d8f66da4",
+   "title": "Warn when --doctest-modules shadows a parent namespace directory",
+   "percentile": 89,
+   "reasons": [
+    "cyclomatic complexity of the touched files is 116, changed by +9",
+    "37 changed lines in 1 production file",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-12-20",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/0ff802a49f4e6b704461216a62cd1b90d8f66da4"
+  },
+  {
+   "repo": "pytest",
+   "sha": "1ea3d2a3d4b1d1f58907e2764291d3149d44c242",
+   "title": "Report invalid numeric ini values as usage errors (#15637)",
+   "percentile": 89,
+   "reasons": [
+    "72 changed lines in 5 production files",
+    "cyclomatic complexity of the touched files is 533, changed by +8",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/1ea3d2a3d4b1d1f58907e2764291d3149d44c242"
+  },
+  {
+   "repo": "pytest",
+   "sha": "a320d0b195683c90a69a17f7b18e332825a77e51",
+   "title": "Preserve encoding and error handling of the replaced streams (#15059)",
+   "percentile": 88,
+   "reasons": [
+    "91 changed lines in 1 production file",
+    "cyclomatic complexity of the touched files is 200, changed by +18",
+    "a touched file has had 26 earlier fixes"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/a320d0b195683c90a69a17f7b18e332825a77e51"
+  },
+  {
+   "repo": "pytest",
+   "sha": "43771998b98b3016849ba99f7f848e7ab07893f3",
+   "title": "Count failed subtests separately in the terminal summary (#15559)",
+   "percentile": 81,
+   "reasons": [
+    "cyclomatic complexity of the touched files is 805, changed by +9",
+    "the author's first change in this repo",
+    "a touched file has had 46 earlier fixes"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/43771998b98b3016849ba99f7f848e7ab07893f3"
+  },
+  {
+   "repo": "pytest",
+   "sha": "aca0a38baba37dbabd54d6323710ee3150216034",
+   "title": "fix: sort --fixtures output by display columns only",
+   "percentile": 78,
+   "reasons": [
+    "a touched file has had 44 earlier fixes",
+    "cyclomatic complexity of the touched files is 396, changed by +2",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/aca0a38baba37dbabd54d6323710ee3150216034"
+  },
+  {
+   "repo": "pytest",
+   "sha": "35ace931358c9907d4f06f62612b55e92dfbb080",
+   "title": "Fix missing operand explanations in comparison diffs",
+   "percentile": 76,
+   "reasons": [
+    "a touched file has had 45 earlier fixes",
+    "the author's first change in this repo",
+    "cyclomatic complexity of the touched files is 223, changed by +4"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/35ace931358c9907d4f06f62612b55e92dfbb080"
+  },
+  {
+   "repo": "pytest",
+   "sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+   "title": "fix: resolve cache_dir and guard --cache-clear",
+   "percentile": 75,
+   "reasons": [
+    "31 changed lines in 1 production file",
+    "a touched file has changed 117 times before",
+    "a touched file has had 20 earlier fixes"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/0a323d2d6a3e528c57919747cb2332417612b4d8"
+  },
+  {
+   "repo": "pytest",
+   "sha": "ed4b0aa5b73e85e1836a2140092d04c315ef5eb2",
+   "title": "Skip fixture reordering work for unused scopes",
+   "percentile": 73,
+   "reasons": [
+    "a touched file has had 45 earlier fixes",
+    "the author's first change in this repo",
+    "cyclomatic complexity of the touched files is 398, changed by +6"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/ed4b0aa5b73e85e1836a2140092d04c315ef5eb2"
+  },
+  {
+   "repo": "pytest",
+   "sha": "ac98dd5dc43034f7d5f7f19519e2ef3e51a20fd7",
+   "title": "Fix mapping assertion diff when keys() returns a list",
+   "percentile": 72,
+   "reasons": [
+    "cyclomatic complexity of the touched files is 19, changed by +2",
+    "the author's first change in this repo",
+    "the touched files are 211 days old on average"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/ac98dd5dc43034f7d5f7f19519e2ef3e51a20fd7"
+  },
+  {
+   "repo": "pytest",
+   "sha": "0a444c57b16a920aba94bbfe07a5ccf7cfdc2639",
+   "title": "Fix cleanup of empty directories under read-only parents",
+   "percentile": 63,
+   "reasons": [
+    "a touched file has had 31 earlier fixes",
+    "the author's first change in this repo",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/0a444c57b16a920aba94bbfe07a5ccf7cfdc2639"
+  },
+  {
+   "repo": "pytest",
+   "sha": "d724b39372f859f2ef4f95fab1d7bfdd27c6234f",
+   "title": "raises: reject regex escapes and trailing \\ in literal match diffs",
+   "percentile": 55,
+   "reasons": [
+    "the touched files are 657 days old on average",
+    "the author has landed 1 change here, 0 of them in these files",
+    "a touched file has changed 23 times before"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/d724b39372f859f2ef4f95fab1d7bfdd27c6234f"
+  },
+  {
+   "repo": "pytest",
+   "sha": "10089ddf7e3740427806acb64074af96203d463c",
+   "title": "Show source line for exceptions in later match cases",
+   "percentile": 53,
+   "reasons": [
+    "the author's first change in this repo",
+    "0 files that usually change with these are not in this PR",
+    "a touched file has changed 57 times before"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/10089ddf7e3740427806acb64074af96203d463c"
+  },
+  {
+   "repo": "pytest",
+   "sha": "b4259ca8afbe0e35b61e61426a65b3776c26aac5",
+   "title": "Mark autouse fixtures with [autouse] in --setup-show and --fixtures-per-test",
+   "percentile": 52,
+   "reasons": [
+    "a touched file has had 45 earlier fixes",
+    "cyclomatic complexity of the touched files is 424, changed by +2",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/b4259ca8afbe0e35b61e61426a65b3776c26aac5"
+  },
+  {
+   "repo": "pytest",
+   "sha": "d1be9125e96cf00b919825f2a764d5de7f2ca8e0",
+   "title": "Report invalid minversion and verbosity_assertions at startup (#15685)",
+   "percentile": 49,
+   "reasons": [
+    "a touched file has had 50 earlier fixes",
+    "the author has landed 1 change here, 1 of them in these files",
+    "the change is spread over 2 directories"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/d1be9125e96cf00b919825f2a764d5de7f2ca8e0"
+  },
+  {
+   "repo": "pytest",
+   "sha": "8eab7c4a86d13eac48346df64852616a6737128f",
+   "title": "Avoid duplicate function arguments when `--showlocals` is enabled (#15156)",
+   "percentile": 43,
+   "reasons": [
+    "a touched file has had 35 earlier fixes",
+    "cyclomatic complexity of the touched files is 313, changed by +1",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/8eab7c4a86d13eac48346df64852616a6737128f"
+  },
+  {
+   "repo": "pytest",
+   "sha": "ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7",
+   "title": "Hide progress output when running with -qq",
+   "percentile": 34,
+   "reasons": [
+    "a touched file has had 46 earlier fixes",
+    "cyclomatic complexity of the touched files is 409, changed by +3",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7"
+  },
+  {
+   "repo": "pytest",
+   "sha": "f1ae339ba437278db7ead24e014fc32013a6000f",
+   "title": "approx: treat bool actual values as unequal to numbers",
+   "percentile": 33,
+   "reasons": [
+    "cyclomatic complexity of the touched files is 191, changed by +2",
+    "a touched file has had 21 earlier fixes",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/f1ae339ba437278db7ead24e014fc32013a6000f"
+  },
+  {
+   "repo": "pytest",
+   "sha": "0c96a2979c9751db93514103d568ea996b987b69",
+   "title": "assertion: fix crash explaining dict.items() comparisons with unhashable values",
+   "percentile": 32,
+   "reasons": [
+    "a touched file has had 1 author",
+    "the touched files are 211 days old on average",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/0c96a2979c9751db93514103d568ea996b987b69"
+  },
+  {
+   "repo": "pytest",
+   "sha": "f79d2749669abdb531bee8c696a430bdf42ddde8",
+   "title": "Always call pytest_runtest_logfinish, even on Exit/KeyboardInterrupt",
+   "percentile": 28,
+   "reasons": [
+    "a touched file has had 33 earlier fixes",
+    "the author's first change in this repo",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-23",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/f79d2749669abdb531bee8c696a430bdf42ddde8"
+  },
+  {
+   "repo": "pytest",
+   "sha": "a3853d0f0dd67d34fa133ea95e99899035751ba4",
+   "title": "Fix __tracebackhide__ for ExceptionGroup frames sharing a source location",
+   "percentile": 27,
+   "reasons": [
+    "a touched file has had 34 earlier fixes",
+    "the change is spread over 1 directory",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/a3853d0f0dd67d34fa133ea95e99899035751ba4"
+  },
+  {
+   "repo": "pytest",
+   "sha": "d44655787fe62ea915000c8f138ee0045103c908",
+   "title": "Set UTF-8 mode for pytester subprocesses",
+   "percentile": 26,
+   "reasons": [
+    "the author's first change in this repo",
+    "a touched file has had 32 earlier fixes",
+    "cyclomatic complexity of the touched files is 262, changed by +2"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/d44655787fe62ea915000c8f138ee0045103c908"
+  },
+  {
+   "repo": "pytest",
+   "sha": "d97ba6e2ada75abc22858565c50382edb20fd792",
+   "title": "Make Pytester.syspathinsert() affect subprocesses",
+   "percentile": 13,
+   "reasons": [
+    "the author's first change in this repo",
+    "a touched file has had 32 earlier fixes",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-12-20",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/d97ba6e2ada75abc22858565c50382edb20fd792"
+  },
+  {
+   "repo": "pytest",
+   "sha": "9db96df38251e6214b4be103d2aa21897594fbd4",
+   "title": "Keep user site importable when HOME is redirected (#15569)",
+   "percentile": 7,
+   "reasons": [
+    "a touched file has had 32 earlier fixes",
+    "cyclomatic complexity of the touched files is 264, changed by +3",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/9db96df38251e6214b4be103d2aa21897594fbd4"
+  },
+  {
+   "repo": "pytest",
+   "sha": "430211f048985d5c8a09288b47066046703fc062",
+   "title": "Fix the messages raised by pylint 4.2.1",
+   "percentile": 7,
+   "reasons": [
+    "a touched file has had 24 earlier fixes",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/pytest-dev/pytest/commit/430211f048985d5c8a09288b47066046703fc062"
+  },
+  {
+   "repo": "celery",
+   "sha": "8fde6a01cc6eec22f8fcb82c96102edbc5d6716a",
+   "title": "Stop the result store wait before the worker's own time limits (#11183)",
+   "percentile": 94,
+   "reasons": [
+    "104 changed lines in 3 production files",
+    "cyclomatic complexity of the touched files is 784, changed by +18",
+    "a touched file has had 60 earlier fixes"
+   ],
+   "date": "2026-11-30",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/8fde6a01cc6eec22f8fcb82c96102edbc5d6716a"
+  },
+  {
+   "repo": "celery",
+   "sha": "90d8e013a9c71708cb95e2109effa7e764ad83b3",
+   "title": "Read the Redis result consumer's replies when sending a task (#11200)",
+   "percentile": 91,
+   "reasons": [
+    "cyclomatic complexity of the touched files is 249, changed by +10",
+    "48 changed lines in 2 production files",
+    "a touched file has had 34 earlier fixes"
+   ],
+   "date": "2026-12-04",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/90d8e013a9c71708cb95e2109effa7e764ad83b3"
+  },
+  {
+   "repo": "celery",
+   "sha": "79b639ab83b1e457558025cc44d285d819d5c95e",
+   "title": "fix(canvas): link errbacks to nested chords in a frozen chord header (#10784)",
+   "percentile": 86,
+   "reasons": [
+    "cyclomatic complexity of the touched files is 1157, changed by +15",
+    "86 changed lines in 3 production files",
+    "a touched file has had 104 earlier fixes"
+   ],
+   "date": "2026-12-09",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/79b639ab83b1e457558025cc44d285d819d5c95e"
+  },
+  {
+   "repo": "celery",
+   "sha": "e3179b4c2c467d6f364427700f4c786159d083f3",
+   "title": "Restore a KV-store chord's group only on the part that completes it (#11176)",
+   "percentile": 82,
+   "reasons": [
+    "106 changed lines in 2 production files",
+    "cyclomatic complexity of the touched files is 1022, changed by +11",
+    "a touched file has had 103 earlier fixes"
+   ],
+   "date": "2026-12-01",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/e3179b4c2c467d6f364427700f4c786159d083f3"
+  },
+  {
+   "repo": "celery",
+   "sha": "e24fb61da5c4f12feb76c4480422cbde993db64d",
+   "title": "Keep event dispatcher heartbeat failures from restarting the task consumer (#11235)",
+   "percentile": 81,
+   "reasons": [
+    "79 changed lines in 2 production files",
+    "a touched file has had 15 earlier fixes",
+    "the author has landed 2 changes here, 0 of them in these files"
+   ],
+   "date": "2026-12-22",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/e24fb61da5c4f12feb76c4480422cbde993db64d"
+  },
+  {
+   "repo": "celery",
+   "sha": "86ae2fe293fdfdefc8714801a3edbd64b724d701",
+   "title": "Clear stale queue indices when destroying prefork worker queues (#11195)",
+   "percentile": 78,
+   "reasons": [
+    "a touched file has had 29 earlier fixes",
+    "cyclomatic complexity of the touched files is 314, changed by +7",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-12-09",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/86ae2fe293fdfdefc8714801a3edbd64b724d701"
+  },
+  {
+   "repo": "celery",
+   "sha": "a651e086b7db3b196ef592e1f7dbb5418ec910b3",
+   "title": "fix(worker): store no failure for a task requeued by a time limit (#11185)",
+   "percentile": 74,
+   "reasons": [
+    "a touched file has had 27 earlier fixes",
+    "cyclomatic complexity of the touched files is 248, changed by +5",
+    "the author has landed 12 changes here, 0 of them in these files"
+   ],
+   "date": "2026-11-30",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/a651e086b7db3b196ef592e1f7dbb5418ec910b3"
+  },
+  {
+   "repo": "celery",
+   "sha": "d3548df3b98ece4b6d1968662177457e0af29307",
+   "title": "Skip revoked or expired queued tasks in non-signal-safe pools (#11205)",
+   "percentile": 72,
+   "reasons": [
+    "a touched file has had 28 earlier fixes",
+    "cyclomatic complexity of the touched files is 275, changed by +5",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-12-07",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/d3548df3b98ece4b6d1968662177457e0af29307"
+  },
+  {
+   "repo": "celery",
+   "sha": "acb1428d2e01b963a325707c3c4a9331caf45ee7",
+   "title": "Fix Redis result consumer missing results stored during pub/sub reconnect (#11089) (#11108)",
+   "percentile": 65,
+   "reasons": [
+    "a touched file has had 33 earlier fixes",
+    "the author has landed 6 changes here, 0 of them in these files",
+    "a touched file has had 68 authors"
+   ],
+   "date": "2026-11-28",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/acb1428d2e01b963a325707c3c4a9331caf45ee7"
+  },
+  {
+   "repo": "celery",
+   "sha": "659ec75958b2d0ebebed797b4d04025d5cec068e",
+   "title": "Complete a chord whose header chain ends in a group (#11186)",
+   "percentile": 63,
+   "reasons": [
+    "a touched file has had 60 earlier fixes",
+    "cyclomatic complexity of the touched files is 474, changed by +4",
+    "35 changed lines in 2 production files"
+   ],
+   "date": "2026-11-30",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/659ec75958b2d0ebebed797b4d04025d5cec068e"
+  },
+  {
+   "repo": "celery",
+   "sha": "72e1579830b3a475ae17a9109dab4a6fbb095adb",
+   "title": "fix(database): store UTC date_done in DatabaseBackend._update_result (#11230)",
+   "percentile": 60,
+   "reasons": [
+    "a touched file has had 20 earlier fixes",
+    "the author's first change in this repo",
+    "cyclomatic complexity of the touched files is 112, changed by +2"
+   ],
+   "date": "2026-12-12",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/72e1579830b3a475ae17a9109dab4a6fbb095adb"
+  },
+  {
+   "repo": "celery",
+   "sha": "5c67264064e141411af2ed10ae7aa63d967a8d05",
+   "title": "Don't fail to set up the database backend while the database is down (#11193)",
+   "percentile": 59,
+   "reasons": [
+    "a touched file has had 20 earlier fixes",
+    "the author has landed 1 change here, 0 of them in these files",
+    "cyclomatic complexity of the touched files is 92, changed by +2"
+   ],
+   "date": "2026-11-30",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/5c67264064e141411af2ed10ae7aa63d967a8d05"
+  },
+  {
+   "repo": "celery",
+   "sha": "e6e77e3cf247ebad292c3340c452f991307ccd17",
+   "title": "fix(app): apply eventlet/gevent patches in Celery.start() (GH-8168) (#10980)",
+   "percentile": 57,
+   "reasons": [
+    "a touched file has had 57 earlier fixes",
+    "the author has landed 11 changes here, 1 of them in these files",
+    "cyclomatic complexity of the touched files is 326, changed by +1"
+   ],
+   "date": "2026-11-30",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/e6e77e3cf247ebad292c3340c452f991307ccd17"
+  },
+  {
+   "repo": "celery",
+   "sha": "0e500e09c40ad4fde502b5f3c9c45914fcee4e5c",
+   "title": "fix: use explicit UTF-8 encoding for text files (#11247)",
+   "percentile": 35,
+   "reasons": [
+    "the author has landed 14 changes here, 1 of them in these files",
+    "the change is spread over 3 directories",
+    "a touched file has changed 132 times before"
+   ],
+   "date": "2026-12-13",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/0e500e09c40ad4fde502b5f3c9c45914fcee4e5c"
+  },
+  {
+   "repo": "celery",
+   "sha": "e9239d3de3e5523d1e75e93cf2fab9b2e5b65e32",
+   "title": "worker: send worker_shutdown on cold shutdown (SIGQUIT) (#11104)",
+   "percentile": 31,
+   "reasons": [
+    "the author has landed 2 changes here, 0 of them in these files",
+    "a touched file has changed 18 times before",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-05",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/e9239d3de3e5523d1e75e93cf2fab9b2e5b65e32"
+  },
+  {
+   "repo": "celery",
+   "sha": "1803162ab9d3dafe6e90ea1b424f0a56202fcab2",
+   "title": "Fixed CouchDB backend handling of URL-encoded credentials. (#11207)",
+   "percentile": 26,
+   "reasons": [
+    "the author has landed 13 changes here, 0 of them in these files",
+    "a touched file has changed 16 times before",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-13",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/1803162ab9d3dafe6e90ea1b424f0a56202fcab2"
+  },
+  {
+   "repo": "celery",
+   "sha": "ce68a202adb14a230298b90e62b9dc2aa48426a4",
+   "title": "Merge signature options in chunks apply_async (#11050)",
+   "percentile": 23,
+   "reasons": [
+    "a touched file has had 103 earlier fixes",
+    "cyclomatic complexity of the touched files is 609, changed by +5",
+    "the author has landed 2 changes here, 0 of them in these files"
+   ],
+   "date": "2026-11-29",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/ce68a202adb14a230298b90e62b9dc2aa48426a4"
+  },
+  {
+   "repo": "celery",
+   "sha": "0e92f006b2df43f1d7efbb153a8089b3bade6b47",
+   "title": "Fix AttributeError when --autoscale gets a non-integer value (#11188)",
+   "percentile": 23,
+   "reasons": [
+    "a touched file has had 22 earlier fixes",
+    "the author has landed 1 change here, 0 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-11-30",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/0e92f006b2df43f1d7efbb153a8089b3bade6b47"
+  },
+  {
+   "repo": "celery",
+   "sha": "350025af0d3114ffd5f3b8bc0a0235816d340a8b",
+   "title": "fix(backends): stop new threads reusing a finished thread's rpc reply queue (#10970)",
+   "percentile": 22,
+   "reasons": [
+    "a touched file has had 58 earlier fixes",
+    "the change is spread over 1 directory",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-11-30",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/350025af0d3114ffd5f3b8bc0a0235816d340a8b"
+  },
+  {
+   "repo": "celery",
+   "sha": "372ea194d3d616c7ab84e8e083000592f765c5ce",
+   "title": "Fix celery status --json output and --quiet handling (#11222)",
+   "percentile": 18,
+   "reasons": [
+    "the author's first change in this repo",
+    "a touched file has changed 14 times before",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-21",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/372ea194d3d616c7ab84e8e083000592f765c5ce"
+  },
+  {
+   "repo": "celery",
+   "sha": "07ec498c4c259c159f62ae535b34afd9cbdc9c3a",
+   "title": "fix(backends): count backend request time against the poll timeout (#11112)",
+   "percentile": 16,
+   "reasons": [
+    "a touched file has had 59 earlier fixes",
+    "cyclomatic complexity of the touched files is 401, changed by +2",
+    "the author has landed 1 change here, 0 of them in these files"
+   ],
+   "date": "2026-11-29",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/07ec498c4c259c159f62ae535b34afd9cbdc9c3a"
+  },
+  {
+   "repo": "celery",
+   "sha": "ebfd0de41a7fc1a6f7960e70a296a1efa3413524",
+   "title": "Don't fail composing an empty chain that has a success callback (#11162) (#11166)",
+   "percentile": 10,
+   "reasons": [
+    "a touched file has had 103 earlier fixes",
+    "the author's first change in this repo",
+    "cyclomatic complexity of the touched files is 607, changed by +1"
+   ],
+   "date": "2026-11-28",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/ebfd0de41a7fc1a6f7960e70a296a1efa3413524"
+  },
+  {
+   "repo": "celery",
+   "sha": "53ec273ffda32d211e7b37d2757dd88ec7d5f6f6",
+   "title": "Copy a router's returned route before adding message options to it (#10951)",
+   "percentile": 9,
+   "reasons": [
+    "the author has landed 3 changes here, 0 of them in these files",
+    "a touched file has changed 60 times before",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-11-29",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/53ec273ffda32d211e7b37d2757dd88ec7d5f6f6"
+  },
+  {
+   "repo": "celery",
+   "sha": "3546e947cb638824e59629be89ff5a8f65aaad14",
+   "title": "Skip empty groups when piping task signatures (#11175)",
+   "percentile": 9,
+   "reasons": [
+    "a touched file has had 103 earlier fixes",
+    "the author has landed 61 changes here, 2 of them in these files",
+    "cyclomatic complexity of the touched files is 608, changed by +1"
+   ],
+   "date": "2026-11-29",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/3546e947cb638824e59629be89ff5a8f65aaad14"
+  },
+  {
+   "repo": "celery",
+   "sha": "88615b3f18c635fe0a6af58ecc08dc30dd296097",
+   "title": "Fix canvas issues with group result order, signature replacement, and stamping (#11203)",
+   "percentile": 9,
+   "reasons": [
+    "a touched file has had 103 earlier fixes",
+    "the author has landed 62 changes here, 3 of them in these files",
+    "the change is spread over 1 directory"
+   ],
+   "date": "2026-12-07",
+   "compared_with": 500,
+   "url": "https://github.com/celery/celery/commit/88615b3f18c635fe0a6af58ecc08dc30dd296097"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "8ffd1ad8c3c5ffd9546d15a49cca7f0f8c7e3a2c",
+   "title": "Bump ty to 0.0.90 (#14763)",
+   "percentile": 97,
+   "reasons": [
+    "508 changed lines in 73 production files",
+    "a touched file could not be parsed, so its complexity is unknown",
+    "a touched file has had 92 earlier fixes"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/8ffd1ad8c3c5ffd9546d15a49cca7f0f8c7e3a2c"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "943bf0d191e8e3fada0c7cf0ecd90a066f2e622d",
+   "title": "Use Ruff rule names in place of codes (#14761)",
+   "percentile": 95,
+   "reasons": [
+    "266 changed lines in 64 production files",
+    "a touched file could not be parsed, so its complexity is unknown",
+    "a touched file has had 92 earlier fixes"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/943bf0d191e8e3fada0c7cf0ecd90a066f2e622d"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "f03a2433a941e17162795c5ebf44dc751989011d",
+   "title": "Bump Ruff to 0.17.1 (#14760)",
+   "percentile": 91,
+   "reasons": [
+    "138 changed lines in 20 production files",
+    "a touched file could not be parsed, so its complexity is unknown",
+    "a touched file has had 92 earlier fixes"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/f03a2433a941e17162795c5ebf44dc751989011d"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "a74616a89c342ae0bded4145a16ba50a74ec698c",
+   "title": "Run Pyrefly in CI (#14499)",
+   "percentile": 89,
+   "reasons": [
+    "100 changed lines in 25 production files",
+    "a touched file could not be parsed, so its complexity is unknown",
+    "a touched file has had 92 earlier fixes"
+   ],
+   "date": "2026-10-23",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/a74616a89c342ae0bded4145a16ba50a74ec698c"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "d19cbb5083c5f2f1588ee3a78a0cc3b2f03bbe01",
+   "title": "Fix tests for Docutils 1.0 pre-releases",
+   "percentile": 85,
+   "reasons": [
+    "103 changed lines in 11 production files",
+    "a touched file could not be parsed, so its complexity is unknown",
+    "a touched file has had 92 earlier fixes"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/d19cbb5083c5f2f1588ee3a78a0cc3b2f03bbe01"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "b127b9478aa4654a82eeadf1a1e89715d3927608",
+   "title": "Add ``app.add_static_dir()`` for copying extension static files (#14219)",
+   "percentile": 84,
+   "reasons": [
+    "66 changed lines in 4 production files",
+    "a touched file could not be parsed, so its complexity is unknown",
+    "the author has landed 3 changes here, 0 of them in these files"
+   ],
+   "date": "2025-12-31",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/b127b9478aa4654a82eeadf1a1e89715d3927608"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "9448f26ec649d9ab7559a101d84f4a564f839c43",
+   "title": "Drop support for Python 3.12 (#14762)",
+   "percentile": 79,
+   "reasons": [
+    "70 changed lines in 13 production files",
+    "a touched file could not be parsed, so its complexity is unknown",
+    "the touched files are 2607 days old on average"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/9448f26ec649d9ab7559a101d84f4a564f839c43"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "378a332a8fb7cc608d51c17e3732e57ef3ab0543",
+   "title": "Fix tests for Python 3.16 pre-releases",
+   "percentile": 62,
+   "reasons": [
+    "the touched files are 438 days old on average",
+    "cyclomatic complexity of the touched files is 186, changed by +4",
+    "a touched file has had 1 author"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/378a332a8fb7cc608d51c17e3732e57ef3ab0543"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "c386315ff1933f94fa3746ed0084074d41f58059",
+   "title": "Improve documentation for ``add_js_file()`` and ``add_css_file()`` (#14322)",
+   "percentile": 60,
+   "reasons": [
+    "66 changed lines in 1 production file",
+    "a touched file has had 40 earlier fixes",
+    "the author's first change in this repo"
+   ],
+   "date": "2026-10-23",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/c386315ff1933f94fa3746ed0084074d41f58059"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "b06d92e80eed130e1dd4e67cac4afa1267424f1a",
+   "title": "Pin ty to 0.0.10 and clear remaining check failures (#14538)",
+   "percentile": 56,
+   "reasons": [
+    "the touched files are 2431 days old on average",
+    "a touched file has had 6 authors",
+    "the author has landed 68 changes here, 0 of them in these files"
+   ],
+   "date": "2026-08-06",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/b06d92e80eed130e1dd4e67cac4afa1267424f1a"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "a4c976d17985f55a223d5b4b6bf2d0373a9797a7",
+   "title": "Bump mypy to 2.4.0 (#14764)",
+   "percentile": 54,
+   "reasons": [
+    "a touched file could not be parsed, so its complexity is unknown",
+    "the touched files are 1934 days old on average",
+    "the change is spread over 2 directories"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/a4c976d17985f55a223d5b4b6bf2d0373a9797a7"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "412cebf1660c54966245a88269516e54d0a85c37",
+   "title": "Increase minimum required dependency versions (#14766)",
+   "percentile": 54,
+   "reasons": [
+    "a touched file could not be parsed, so its complexity is unknown",
+    "the change is spread over 4 directories",
+    "a touched file has had 18 earlier fixes"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/412cebf1660c54966245a88269516e54d0a85c37"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "9af5b469df42c810c62453661c1974c0f254e674",
+   "title": "Derive JS class name from stemmer filename to fix Chinese search (#14416)",
+   "percentile": 50,
+   "reasons": [
+    "a touched file could not be parsed, so its complexity is unknown",
+    "the author has landed 18 changes here, 0 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-07-22",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/9af5b469df42c810c62453661c1974c0f254e674"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "03fef06c4a90d7e83956a673889787811f73bc0d",
+   "title": "Fix prerelease level type narrowing in ``bump_version.py`` (#14536)",
+   "percentile": 39,
+   "reasons": [
+    "the author has landed 69 changes here, 0 of them in these files",
+    "a touched file has had 1 earlier fix",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-10-22",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/03fef06c4a90d7e83956a673889787811f73bc0d"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "5aff16e012d07a738c4590c9da01d9118dc27eaa",
+   "title": "Fix LaTeX figure anchors inside topics (#14875)",
+   "percentile": 25,
+   "reasons": [
+    "a touched file has had 92 earlier fixes",
+    "the author's first change in this repo",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-12-03",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/5aff16e012d07a738c4590c9da01d9118dc27eaa"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "20f1c46790d370b50fa7396cca3e1cc658ce9f89",
+   "title": "LaTeX: Inhibit breaks for rows with merged vertical cells (#14227)",
+   "percentile": 21,
+   "reasons": [
+    "a touched file has had 92 earlier fixes",
+    "the author's first change in this repo",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2025-12-30",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/20f1c46790d370b50fa7396cca3e1cc658ce9f89"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "035a07c32c3241fd3356f4d827800c1f88525272",
+   "title": "Add missing hyphen to CVE and CWE role formats (#14797)",
+   "percentile": 18,
+   "reasons": [
+    "the author has landed 19 changes here, 1 of them in these files",
+    "a touched file has had 23 earlier fixes",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-10-29",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/035a07c32c3241fd3356f4d827800c1f88525272"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "8a1f78a3edbf146d7e6863c0e8861f5e2d6a1275",
+   "title": "Clarify the add_object_type parse_node callback signature (#14639)",
+   "percentile": 16,
+   "reasons": [
+    "a touched file has had 40 earlier fixes",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-10-23",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/8a1f78a3edbf146d7e6863c0e8861f5e2d6a1275"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "044c841f8b57653b79c650e85fa947fc51f2bdba",
+   "title": "Bump version to 9.1.1 (in development) (#14483)",
+   "percentile": 13,
+   "reasons": [
+    "the author has landed 173 changes here, 0 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-06-09",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/044c841f8b57653b79c650e85fa947fc51f2bdba"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "ed05fdda1410e4b0140f5611ae8e0f77c9f36eb0",
+   "title": "Bump version",
+   "percentile": 12,
+   "reasons": [
+    "the author has landed 1606 changes here, 137 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/ed05fdda1410e4b0140f5611ae8e0f77c9f36eb0"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "6f4fcc7b704717bca477ec755e68ea3d6786678c",
+   "title": "Bump version",
+   "percentile": 9,
+   "reasons": [
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-10-21",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/6f4fcc7b704717bca477ec755e68ea3d6786678c"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "8ab960098a8e12b8893bd3ceafc394759118346b",
+   "title": "Bump to 9.1.0 candidate 2",
+   "percentile": 4,
+   "reasons": [
+    "the author has landed 1597 changes here, 134 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2025-12-27",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/8ab960098a8e12b8893bd3ceafc394759118346b"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "cc7c6f435ad37bb12264f8118c8461b230e6830c",
+   "title": "Bump to 9.1.0 final",
+   "percentile": 3,
+   "reasons": [
+    "the author has landed 1598 changes here, 135 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2025-12-31",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/cc7c6f435ad37bb12264f8118c8461b230e6830c"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "479428338eb86b6fe2984ef22eee1f73269f9cb4",
+   "title": "Bump to 9.1.1 final",
+   "percentile": 3,
+   "reasons": [
+    "the author has landed 1605 changes here, 136 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-10-20",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/479428338eb86b6fe2984ef22eee1f73269f9cb4"
+  },
+  {
+   "repo": "sphinx",
+   "sha": "7b2c103eaa4cabf0ac47224c444cf0cbc7c745e5",
+   "title": "Bump to 9.2.0 final",
+   "percentile": 3,
+   "reasons": [
+    "the author has landed 1615 changes here, 140 of them in these files",
+    "0 files that usually change with these are not in this PR"
+   ],
+   "date": "2026-10-21",
+   "compared_with": 500,
+   "url": "https://github.com/sphinx-doc/sphinx/commit/7b2c103eaa4cabf0ac47224c444cf0cbc7c745e5"
+  }
+ ]
+}

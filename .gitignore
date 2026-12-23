@@ -1,5 +1,5 @@
-repos/
-data/
+/repos/
+/data/
 models/
 .venv/
 __pycache__/

@@ -1,0 +1,189 @@
+{
+ "status": "labels not yet audited, holdout pending",
+ "final": "xgboost/pooled",
+ "models": [
+  "logistic/repo",
+  "xgboost/repo",
+  "logistic/pooled",
+  "xgboost/pooled"
+ ],
+ "pairs": 16,
+ "wins": 0,
+ "losses": 0,
+ "n_configs": 60,
+ "rerun_spread": 0.02939999999999998,
+ "repos": [
+  {
+   "repo": "scrapy",
+   "slug": "scrapy/scrapy",
+   "base": 0.05408970976253298,
+   "churn": 0.23684210526315788,
+   "models": {
+    "logistic/repo": {
+     "p": 0.23684210526315788,
+     "diff": -6.938893903907228e-18,
+     "low": -0.03289473684210526,
+     "high": 0.07236842105263158,
+     "verdict": "no clear difference"
+    },
+    "xgboost/repo": {
+     "p": 0.24999999999999997,
+     "diff": 0.013157894736842105,
+     "low": -0.03289473684210526,
+     "high": 0.07894736842105264,
+     "verdict": "no clear difference"
+    },
+    "logistic/pooled": {
+     "p": 0.26973684210526316,
+     "diff": 0.03289473684210526,
+     "low": -0.013157894736842111,
+     "high": 0.0855263157894737,
+     "verdict": "no clear difference"
+    },
+    "xgboost/pooled": {
+     "p": 0.26973684210526316,
+     "diff": 0.03289473684210527,
+     "low": -6.938893903907228e-18,
+     "high": 0.09210526315789475,
+     "verdict": "no clear difference"
+    }
+   }
+  },
+  {
+   "repo": "pytest",
+   "slug": "pytest-dev/pytest",
+   "base": 0.07692307692307693,
+   "churn": 0.313953488372093,
+   "models": {
+    "logistic/repo": {
+     "p": 0.27325581395348836,
+     "diff": -0.04069767441860466,
+     "low": -0.058139534883720936,
+     "high": 0.017441860465116275,
+     "verdict": "no clear difference"
+    },
+    "xgboost/repo": {
+     "p": 0.3081395348837209,
+     "diff": -0.005813953488372117,
+     "low": -0.029069767441860482,
+     "high": 0.042635658914728675,
+     "verdict": "no clear difference"
+    },
+    "logistic/pooled": {
+     "p": 0.28488372093023256,
+     "diff": -0.029069767441860475,
+     "low": -0.058139534883720936,
+     "high": 0.02325581395348838,
+     "verdict": "no clear difference"
+    },
+    "xgboost/pooled": {
+     "p": 0.3023255813953489,
+     "diff": -0.011627906976744207,
+     "low": -0.03492005813953491,
+     "high": 0.05088420542635652,
+     "verdict": "no clear difference"
+    }
+   }
+  },
+  {
+   "repo": "celery",
+   "slug": "celery/celery",
+   "base": 0.07688492063492063,
+   "churn": 0.23,
+   "models": {
+    "logistic/repo": {
+     "p": 0.23,
+     "diff": -6.938893903907228e-18,
+     "low": -0.03750892857142858,
+     "high": 0.03749999999999999,
+     "verdict": "no clear difference"
+    },
+    "xgboost/repo": {
+     "p": 0.245,
+     "diff": 0.015,
+     "low": -0.024999999999999994,
+     "high": 0.065,
+     "verdict": "no clear difference"
+    },
+    "logistic/pooled": {
+     "p": 0.24,
+     "diff": 0.009999999999999981,
+     "low": -0.03,
+     "high": 0.054999999999999986,
+     "verdict": "no clear difference"
+    },
+    "xgboost/pooled": {
+     "p": 0.255,
+     "diff": 0.024999999999999988,
+     "low": -0.010000000000000002,
+     "high": 0.06624999999999999,
+     "verdict": "no clear difference"
+    }
+   }
+  },
+  {
+   "repo": "sphinx",
+   "slug": "sphinx-doc/sphinx",
+   "base": 0.04892367906066536,
+   "churn": 0.2058823529411765,
+   "models": {
+    "logistic/repo": {
+     "p": 0.196078431372549,
+     "diff": -0.009803921568627465,
+     "low": -0.04411764705882354,
+     "high": 0.03431372549019608,
+     "verdict": "no clear difference"
+    },
+    "xgboost/repo": {
+     "p": 0.18137254901960786,
+     "diff": -0.024509803921568638,
+     "low": -0.06372549019607843,
+     "high": 0.02450980392156863,
+     "verdict": "no clear difference"
+    },
+    "logistic/pooled": {
+     "p": 0.19607843137254902,
+     "diff": -0.009803921568627461,
+     "low": -0.044117647058823525,
+     "high": 0.05272671568627434,
+     "verdict": "no clear difference"
+    },
+    "xgboost/pooled": {
+     "p": 0.2107843137254902,
+     "diff": 0.004901960784313708,
+     "low": -0.03431372549019606,
+     "high": 0.049019607843137254,
+     "verdict": "no clear difference"
+    }
+   }
+  }
+ ],
+ "mean": {
+  "base": 0.06420534659529897,
+  "churn": 0.24666948664410684,
+  "models": {
+   "logistic/repo": 0.2340440876472988,
+   "xgboost/repo": 0.2461280209758322,
+   "logistic/pooled": 0.24767474860201116,
+   "xgboost/pooled": 0.25946168430652555
+  }
+ },
+ "ghosts": [
+  0.3267175572519084,
+  0.4046434494195688
+ ],
+ "holdout": [
+  {
+   "repo": "scikit-learn/scikit-learn",
+   "result": null
+  },
+  {
+   "repo": "aio-libs/aiohttp",
+   "result": null
+  },
+  {
+   "repo": "django/django",
+   "result": null
+  }
+ ]
+}
