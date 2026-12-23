@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/src/bugrisk/evaluate.py)",
+      "Edit(/tests/test_evaluate.py)",
+      "Edit(/scripts/check_frozen.py)"
+    ]
+  }
+}

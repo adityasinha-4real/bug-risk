@@ -1,0 +1,10 @@
+repos/
+data/
+models/
+.venv/
+__pycache__/
+*.egg-info/
+.env
+*.pem
+node_modules/
+.next/
