@@ -9,8 +9,9 @@ requires-python = ">=3.10"
 dependencies = ["numpy", "pandas"]
 
 [project.optional-dependencies]
-dev = ["pytest", "pytest-xdist", "ruff"]
+dev = ["pytest", "pytest-xdist", "ruff", "fastapi", "httpx", "pyjwt[crypto]"]
 ml = ["scikit-learn", "xgboost"]
+app = ["fastapi", "uvicorn", "httpx", "pyjwt[crypto]"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -18,6 +19,7 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-n 8"
+filterwarnings = ["ignore:Using `httpx` with"]
 
 [tool.ruff]
 line-length = 120
