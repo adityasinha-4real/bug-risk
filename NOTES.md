@@ -1,5 +1,17 @@
 # Notes
 
 ## Learned
+- Setup: Python 3.11 in .venv. pytest-xdist added so Verify runs the suite in parallel (40s to 12s on Windows).
+- P1.1: R-SZZ is AG-SZZ filtered to the latest change per fix, so both variants cost one round of blames (tested equal).
+  Positives per fold match the SPEC table (21/33/39/25). 33-41% of detected fixes have nothing to blame.
+- P1.2/1.3: audit_sample.py refuses to overwrite reports/audit.csv, because it may hold hand-entered verdicts.
+- P2.1: the cut repo is a real clone fetched up to c, not a rev argument, so no route to the future is left open.
+- P2.3: HEAD's .mailmap leaks. git applies it to all of history, so identities use the .mailmap in force BEFORE c.
+  A merge commit is authored by the merger, so the author of a merged PR is the author of the branch's last commit.
+- P2.4: decision: "prior fixes" = earlier landed changes with a fix title that touched the file. History follows renames.
+- P2.5: decision: test files count as coupled partners; changes of more than 30 .py files are not learned from.
+- P2.6: decision: complexity is summed over the change's files and is NaN if any file does not parse. That is 9-23% of
+  rows, mostly Python 2 history, so the NaN share falls over time.
+- P2.2-2.6 share one pass (features.py) and were developed together, so they are one commit.
 
 ## Blocked

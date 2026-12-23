@@ -2,12 +2,12 @@
 One `/goal` per phase, then `/clear`, so each phase starts with fresh context.
 
 ## Phase 1: labels you can trust
-- [ ] 1.1 `scripts/mine_all.py`: clone the 4 dev repos to `repos/` and mine both variants to `data/<repo>/<variant>/`; skip finished ones.
+- [x] 1.1 `scripts/mine_all.py`: clone the 4 dev repos to `repos/` and mine both variants to `data/<repo>/<variant>/`; skip finished ones.
       Done when: a table of fixes, linked, and positives per fold prints for all 4.
-- [ ] 1.2 `scripts/audit_sample.py`: 60 seeded random links (15 per repo) to `reports/audit.csv` with fix title, fix URL,
+- [x] 1.2 `scripts/audit_sample.py`: 60 seeded random links (15 per repo) to `reports/audit.csv` with fix title, fix URL,
       inducing URL, path, and empty `is_real_fix` and `is_inducing` columns.
       Done when: 60 rows, verdict columns empty.
-- [ ] 1.3 `bugrisk audit reports/audit.csv`: precision with Wilson 95% intervals; refuses if any verdict is blank.
+- [x] 1.3 `bugrisk audit reports/audit.csv`: precision with Wilson 95% intervals; refuses if any verdict is blank.
       Done when: tests cover a filled fixture and the refusal.
 - [ ] 1.4 HUMAN: fill in the 60 rows (about 2 hours). If `is_real_fix` is under 80%, fix the regex, re-mine and draw a new sample.
 
@@ -16,13 +16,13 @@ One `/goal` per phase, then `/clear`, so each phase starts with fresh context.
 ```
 
 ## Phase 2: features
-- [ ] 2.1 Truncation test helper: features for change c on the full repo equal those on a clone cut at c.
+- [x] 2.1 Truncation test helper: features for change c on the full repo equal those on a clone cut at c.
       Done when: it fails on a deliberately leaky feature and passes on churn.
-- [ ] 2.2 Size and diffusion: added, deleted, files, dirs, entropy of the change across files.
-- [ ] 2.3 Author: prior changes in repo, prior changes to these files, days since last change. Resolve `.mailmap`.
-- [ ] 2.4 File history: prior changes, distinct authors, age, prior fixes landed before c.
-- [ ] 2.5 Coupling: files that usually change with these (support >= 5, confidence >= 0.5) but are absent from c.
-- [ ] 2.6 Complexity: cyclomatic complexity before, and its delta. Unparseable files give NaN, not 0.
+- [x] 2.2 Size and diffusion: added, deleted, files, dirs, entropy of the change across files.
+- [x] 2.3 Author: prior changes in repo, prior changes to these files, days since last change. Resolve `.mailmap`.
+- [x] 2.4 File history: prior changes, distinct authors, age, prior fixes landed before c.
+- [x] 2.5 Coupling: files that usually change with these (support >= 5, confidence >= 0.5) but are absent from c.
+- [x] 2.6 Complexity: cyclomatic complexity before, and its delta. Unparseable files give NaN, not 0.
       Done when (2.2-2.6): each has a hand-computed unit test and passes 2.1; all 4 dev repos write features.csv.
 
 ```
