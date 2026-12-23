@@ -45,7 +45,7 @@ One `/goal` per phase, then `/clear`, so each phase starts with fresh context.
 - [ ] 4.2 HUMAN: mine the holdout repos and run the frozen config once. Publish whatever comes out.
 
 ## Phase 5: GitHub App
-- [ ] 5.1 `score_pr(repo, base, head)`: same feature code as training. Done when: replaying 20 landed changes as PRs gives identical features.
+- [x] 5.1 `score_pr(repo, base, head)`: same feature code as training. Done when: replaying 20 landed changes as PRs gives identical features.
 - [ ] 5.2 FastAPI webhook: verify `X-Hub-Signature-256` in constant time, dedupe on delivery ID, answer fast, queue the work.
 - [ ] 5.3 Worker: bare clone cache, fetch `refs/pull/N/head`, score, upsert ONE comment: percentile in this repo, top 3 reasons,
       and the holdout precision. Permissions: contents read, pull requests write. Never check out or run PR code.
