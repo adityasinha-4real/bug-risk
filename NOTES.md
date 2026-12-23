@@ -33,6 +33,9 @@
   no longer matches dev.json.
 - P6.2: decision: with no installed App there are no real PRs, so the list shows the latest 25 landed changes per dev repo
   replayed as PRs, scored by a model fitted only on what was known before the first of them.
+- Audit page for 1.4 (scripts/audit_view.py): blame's original line numbers and file names locate the lines in the inducing
+  diff, even after a rename. On all 60 links the highlighted lines equal the mined n_lines on both sides.
+  The page is git-ignored (third-party code, regenerated in seconds). Answers are saved in the browser per CSV content.
 
 ## Blocked
 Nothing is blocked. Waiting on a human: 1.4, 4.1, 4.2 and 5.5.

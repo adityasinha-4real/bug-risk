@@ -8,3 +8,4 @@ __pycache__/
 *.pem
 node_modules/
 .next/
+/reports/audit.html

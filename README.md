@@ -21,5 +21,6 @@ Rebuild everything, in this order:
     cd web && npm install && npm run build                  # static site in web/out
 
 The GitHub App is described in [docs/APP.md](docs/APP.md).
-The label audit is `reports/audit.csv`: fill in both verdict columns with y or n, then run
+The label audit is `reports/audit.csv`. `python scripts/audit_view.py` writes `reports/audit.html`, a local page that shows
+each link's diffs and takes y/n answers. Replace `reports/audit.csv` with its export, then run
 `python -m bugrisk audit reports/audit.csv`.
